@@ -17,7 +17,7 @@ gem "bcrypt", "~> 3.1.7"
 
 # Search & Caching
 gem "faraday", "~> 2.0" # For Weaviate HTTP client
-gem "aerospike", "~> 3.0" # Aerospike client for caching and rate limiting
+gem "aerospike", "~> 4.2" # Aerospike client for caching and rate limiting
 gem "connection_pool", "~> 2.4"
 
 # Background Jobs
