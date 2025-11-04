@@ -21,7 +21,7 @@ gem "aerospike", "~> 3.0" # Aerospike client for caching and rate limiting
 gem "connection_pool", "~> 2.4"
 
 # Background Jobs
-gem "karafka", "~> 2.4"
+gem "karafka", "~> 2.5"
 
 # API & Serialization
 gem "fast_jsonapi", "~> 1.5"
