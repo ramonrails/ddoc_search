@@ -5,7 +5,7 @@ ruby "3.3.0"
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 8.0.3"
 # Use SQLite for development/test, PostgreSQL for production
-gem "sqlite3", "~> 2.0"
+gem "sqlite3", "~> 2.8"
 gem "pg", "~> 1.5"
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
