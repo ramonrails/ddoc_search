@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2024_10_10_000002) do
+ActiveRecord::Schema[8.0].define(version: 2026_03_02_204058) do
   create_table "documents", force: :cascade do |t|
     t.integer "tenant_id", null: false
     t.string "title", limit: 500, null: false

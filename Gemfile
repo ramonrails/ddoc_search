@@ -1,9 +1,7 @@
 source "https://rubygems.org"
 
-ruby "3.3.0"
-
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem "rails", "~> 8.0.3"
+gem "rails", "~> 8.1.2"
 # Use SQLite for development/test, PostgreSQL for production
 gem "sqlite3", "~> 2.0"
 gem "pg", "~> 1.5"
@@ -69,4 +67,5 @@ group :development, :test do
   gem "rspec-rails", "~> 6.0"
   gem "factory_bot_rails", "~> 6.4"
   gem "faker", "~> 3.2"
+  gem "karafka-testing"
 end

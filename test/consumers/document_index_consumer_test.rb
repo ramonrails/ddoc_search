@@ -1,9 +1,10 @@
 # frozen_string_literal: true
 
 require "test_helper"
+require "karafka/testing/minitest/helpers"
 
 class DocumentIndexConsumerTest < ActiveSupport::TestCase
-  include Karafka::Testing::Support
+  include Karafka::Testing::Minitest::Helpers
 
   def setup
     @messages = []

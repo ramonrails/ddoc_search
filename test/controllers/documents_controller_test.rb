@@ -1,16 +1,26 @@
 require 'test_helper'
 
 class DocumentsControllerTest < ActionDispatch::IntegrationTest
-  include Devise::Test::IntegrationHelpers
-
   setup do
-    @user = users(:one)
-    @tenant = tenants(:one)
-    @document = documents(:one)
+    # Create a test tenant with known API key
+    @tenant = Tenant.create!(
+      name: "Test Tenant",
+      subdomain: "test",
+      document_quota: 1000,
+      rate_limit_per_minute: 100
+    )
 
-    sign_in @user
-    @request.env['devise.mapping'] = Devise.mappings[:user]
-    @request.headers['X-Tenant-ID'] = @tenant.id
+    # Get the API key that was generated
+    @api_key = @tenant.api_key
+
+    @document = Document.create!(
+      title: "Test Document",
+      content: "Test content",
+      tenant: @tenant
+    )
+
+    # Set up API key authentication
+    @request.headers['X-API-Key'] = @api_key
   end
 
   # Smoke Tests
