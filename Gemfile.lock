@@ -86,7 +86,7 @@ GEM
     bigdecimal (4.0.1)
     bootsnap (1.18.6)
       msgpack (~> 1.2)
-    brakeman (7.1.0)
+    brakeman (7.1.1)
       racc
     builder (3.3.0)
     circuitbox (2.0.0)
